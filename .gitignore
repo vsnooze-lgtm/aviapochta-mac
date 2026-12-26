@@ -1,0 +1,14 @@
+*
+!*/
+!/.gitignore
+!/README.md
+!/Package.swift
+!/Sources/Konverty/*.swift
+!/Tests/smoke.sh
+!/Resources/Info.plist
+!/scripts/make_icon.swift
+!/scripts/build_app.sh
+.build/
+.swiftpm/
+dist/
+*.app/
